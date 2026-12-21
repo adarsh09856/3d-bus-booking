@@ -1,0 +1,17 @@
+/Archive/
+/Video/
+/Exports/
+/Checks/
+/Location-Data/
+/dist/
+/.vercel/
+__pycache__/
+*.pyc
+*.sqlite*
+*.db
+*.log
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db

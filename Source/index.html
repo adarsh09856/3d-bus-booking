@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#101b2d"><link rel="icon" href="data:,"><title>Aurel | Interactive 3D Bus Booking</title>
+<meta name="description" content="Explore a 3D coach, scroll through its cabin and choose your berth with Aurel, an interactive bus booking concept by Adarsh Nule.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Aurel | Interactive 3D Bus Booking">
+<meta property="og:description" content="Choose your coach. Step inside. Find your seat. An interactive 3D booking concept by Adarsh Nule.">
+<meta property="og:image" content="/social-preview.jpg">
+<meta name="twitter:card" content="summary_large_image"><link rel="stylesheet" href="aurel.css"></head>
+<body data-mode="home">
+<div id="stage" tabindex="0" aria-label="3D coach. Scroll to walk through, drag sideways to look around."><div id="loading">A U R E L &nbsp; / &nbsp; Preparing the coach</div><div id="pins"></div></div>
+<header><button class="brand" id="home" aria-label="Aurel home"><svg viewBox="0 0 42 33" width="32" fill="none" stroke="currentColor" stroke-width="3"><path d="M3 31 21 3l18 28M13 31l8-13 8 13M0 31h42"/></svg>AUREL</button>
+<button id="journey" aria-label="Search routes and dates"><b id="city"></b><span id="dateLabel"></span>⌄</button>
+<div class="row navtools"><button id="searchTrips">Find buses</button><button id="trips">My trips ↗</button></div></header>
+<main>
+<div id="outside">
+<button class="prev" title="Previous coach (left arrow)" id="prev" aria-label="Previous coach"><svg viewBox="0 0 24 24" width="21" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M20 12H4m7-7-7 7 7 7"/></svg></button><button class="next" title="Next coach (right arrow)" id="next" aria-label="Next coach"><svg viewBox="0 0 24 24" width="21" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button>
+<section class="dock" id="homeDock" aria-label="Choose a coach">
+<div class="row"><div class="identity" aria-live="polite"><small id="series"></small><h1 id="title"></h1></div>
+<div id="colors" role="group" aria-label="Coach and departure"><button data-coach="Midnight">Midnight</button><button data-coach="Garnet">Garnet</button><button data-coach="Jade">Jade</button></div>
+<button class="primary" id="board">Step inside　↗</button></div>
+<div class="stats"><div><small>AC sleeper + seat</small><button id=compare>All departures ↗</button></div><div><small>Departs → arrives</small><strong id="hours"></strong></div><div><small>Journey</small><strong id="duration"></strong></div><div><small>Available</small><strong id="remaining"></strong></div><div><small>Fares from</small><strong id="startPrice"></strong></div><button id="direct">Seat map ↗</button></div>
+</section></div>
+<div id="hint">Scroll to board · Drag to rotate</div>
+<div id="inside" hidden>
+<nav id="views"><button id="walk">Walk inside</button><button id="top">Top view</button><button id="upper">Upper berths</button><button id="lower">Recliners</button></nav>
+<section id="selection" class="dock">
+<div id="mapbox"><div class="row"><small id="deckTitle"></small><small>Front →</small></div><div id="map"></div></div>
+<div class="summary"><strong id="count"></strong><div class="legend">Available <i>Booked</i> <em>Yours</em></div></div>
+<div class="total"><small>Total</small><strong id="amount">₹0</strong></div><button class="primary" id="checkout" disabled>Continue →</button>
+</section>
+<section id="ticket" hidden>
+<div class="pass"><div class="stripe">A U R E L &nbsp; / &nbsp; BOARDING PASS <span id="classLabel"></span></div>
+<div class="route"><strong id="origin"></strong><span>⟶</span><strong id="dest"></strong><strong id="place"></strong></div>
+<div class="details"><span id="ticketDate"></span><b id="ticketFare"></b><i></i></div></div>
+<div class="row"><button class="primary" id="bookNow">Book</button><button id="more">+ Add & pick more</button></div>
+<div class="row"><button id="back">← Back to aisle</button><button id="remove">Remove</button></div>
+</section>
+</div></main>
+<dialog id="panel"></dialog><p role="status" id="notice"></p>
+<script src="geo.js"></script><script src="network.js"></script><script src="planner.js"></script><script src="booking.js"></script><script src="coach.js"></script></body></html>
