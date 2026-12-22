@@ -194,3 +194,9 @@ body[data-drive] #hint{opacity:0}
  .prev,.next{top:33%}
 }
 @media(prefers-reduced-motion:reduce){*,*:before{transition:none!important;animation:none!important}}
+
+@media(max-width:1150px){
+ .navtools project-info{position:absolute;left:3.3%;top:calc(100% - 4px)}
+ body:not([data-mode=home]) .navtools project-info{display:none}
+}
+@media(max-width:800px){.navtools project-info{top:100%;left:3%}}

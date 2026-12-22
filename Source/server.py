@@ -13,7 +13,7 @@ def valid_pair(a,b):
     h=math.sin(math.radians(a[3]-b[3])/2)**2+math.cos(math.radians(a[3]))*math.cos(math.radians(b[3]))*math.sin(math.radians(a[4]-b[4])/2)**2
     return 15<=int(12742*math.asin(math.sqrt(h))+.5)<=1100
 DB=ROOT/'journeys.sqlite'
-files={'geo.js':'text/javascript','network.js':'text/javascript','planner.js':'text/javascript','index.html':'text/html','coach.js':'text/javascript','aurel.css':'text/css','booking.js':'text/javascript'}
+files={'creator.js':'text/javascript','geo.js':'text/javascript','network.js':'text/javascript','planner.js':'text/javascript','index.html':'text/html','coach.js':'text/javascript','aurel.css':'text/css','booking.js':'text/javascript'}
 class Handler(BaseHTTPRequestHandler):
     def send_data(self,data,mime='application/json',code=200,owner=None):
         self.send_response(code)

@@ -4,7 +4,7 @@ from playwright.sync_api import sync_playwright
 ctypes.windll.kernel32.SetPriorityClass(ctypes.windll.kernel32.GetCurrentProcess(),0x4000)
 root=Path(__file__).resolve().parent
 public=root/'dist'
-assert set(p.name for p in public.iterdir())=={'index.html','aurel.css','coach.js','geo.js','network.js','planner.js','booking.js','social-preview.jpg'}
+assert set(p.name for p in public.iterdir())=={'index.html','aurel.css','coach.js','creator.js','geo.js','network.js','planner.js','booking.js','social-preview.jpg'}
 class Handler(http.server.SimpleHTTPRequestHandler):
  def __init__(self,*args,**kwargs):super().__init__(*args,directory=str(public),**kwargs)
  def log_message(self,*args):pass

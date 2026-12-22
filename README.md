@@ -22,7 +22,7 @@ For shared local inventory on Windows, run **Start Aurel.cmd** and visit **http:
 
 Import this repository into Vercel with the repository root as the project root. The included vercel.json runs **node build-static.mjs** and publishes **dist**. A Netlify configuration is also included.
 
-The static build copies eight explicit website files into dist. Python scripts, databases, checks, exports and source material inputs are excluded from that output.
+The static build copies nine explicit website files into dist. Python scripts, databases, checks, exports and source material inputs are excluded from that output.
 
 [See Vercel project configuration](https://vercel.com/docs/project-configuration).
 
@@ -39,3 +39,17 @@ Run **py -3 pack.py** to generate the standalone offline HTML and website source
 Fares, departures and occupancy are simulated. This concept does not issue travel tickets or process payments. Backgrounds are representative regional panoramas. Three.js, GeoNames, OpenStreetMap-derived stop data and Poly Haven material credits are in Source/README.txt and Source/THREE-LICENSE.txt.
 
 This repository contains the booking website. Reel production, videos, render frames and earlier builds are kept in separate local folders outside this Git repository.
+
+## Project links
+
+Edit the three settings at the top of [creator.js](Source/creator.js) before publishing. Use public links only. Leave a setting empty to show “Coming soon”.
+
+- `sourceURL` opens this project's source code checkout or enquiry page.
+- `supportURL` opens your optional coffee or tip page.
+- `contactURL` opens a business profile or a `mailto:` link for custom development.
+
+Use HTTPS for the checkout and support pages. Keep credentials and paid downloads outside the public site. These links send visitors to an external service. The demo does not process purchases or deliver files.
+
+On the published HTTPS site, **Project links → Copy demo link** copies the current website address without its query or fragment. Use that address for demo requests.
+
+Rebuild the static site with `node build-static.mjs` after editing these settings. Run `py -3 pack.py` to refresh the offline export.
