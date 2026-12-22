@@ -20,7 +20,7 @@ For shared local inventory on Windows, run **Start Aurel.cmd** and visit **http:
 
 ## Deploy the static demo
 
-Import this repository into Vercel with the repository root as the project root. The included vercel.json runs **node build-static.mjs** and publishes **dist**. A Netlify configuration is also included.
+Import this repository into Vercel with the repository root as the project root. Select **Other**, leave overrides off and use the settings in the repository. No environment variables or database are needed. Each browser has independent demo inventory. The included vercel.json runs **node build-static.mjs** and publishes **dist**. A Netlify configuration is also included.
 
 The static build copies nine explicit website files into dist. Python scripts, databases, checks, exports and source material inputs are excluded from that output.
 
